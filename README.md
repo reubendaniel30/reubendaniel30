@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java&theme=dark" alt="languages" />
+<img src="https://skillicons.dev/icons?i=python,java,html&theme=dark" alt="languages" />
 
 </div>
 
