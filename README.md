@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Halo%2C%20saya%20Reuben%20Daniel&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20Student%20%7C%20Formula%201%20Fan&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I%27m%20Reuben%20Daniel&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20Student%20%7C%20Formula%201%20Fan&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Reuben+Daniel;Formula+1+Fan;Lights+out+and+away+we+go!" alt="Typing SVG" />
@@ -19,9 +19,9 @@
 ## 👨‍💻 About Me
 
 
-- 🌱 Sedang belajar **Python, Java, dan Machine Learning**
-- 🏎️ Penggemar **Formula 1**
-- 💬 Tanya saya tentang **Python dan Java**
+- 🌱 Learning **Python, Java, and Machine Learning**
+- 🏎️ A **Formula 1** fan
+- 💬 Ask me about **Python and Java**
 
 ---
 
@@ -35,7 +35,7 @@
 
 ---
 
-## 📌 Proyek Unggulan
+## 📌 Featured Projects
 
 <div align="center">
 
@@ -50,7 +50,7 @@
 
 ---
 
-## 🤝 Mari Terhubung
+## 🤝 Let's Connect
 
 <div align="center">
 
