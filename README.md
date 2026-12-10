@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Reuben+Daniel;Formula+1+Fan;Lights+out+and+away+we+go!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Reuben+Daniel;Formula+1+Fan+RedBull;Lights+out+and+away+we+go!" alt="Typing SVG" />
 </p>
 
 🎓 **Informatics Engineering** student at Universitas Pamulang, Indonesia
