@@ -16,19 +16,9 @@
 
 ---
 
-## 👨‍💻 Tentang Saya
+## 👨‍💻 About Me
 
-```js
-const saya = {
-  nama: "Reuben Daniel",
-  lokasi: "Indonesia 🇮🇩",
-  pendidikan: "Teknik Informatika, Universitas Pamulang",
-  sedangDipelajari: ["Python", "Java", "Machine Learning"],
-  hobi: "Formula 1 🏎️",
-};
-```
 
-- 🔭 Sedang mengerjakan **tugas kelompok**
 - 🌱 Sedang belajar **Python, Java, dan Machine Learning**
 - 🏎️ Penggemar **Formula 1**
 - 💬 Tanya saya tentang **Python dan Java**
