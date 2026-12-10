@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I%27m%20Reuben%20Daniel&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20Student%20%7C%20Formula%201%20Fan&descAlignY=58&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F70000&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Reuben+Daniel;Formula+1+Fan;Lights+out+and+away+we+go!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Lights%20out%20and%20away%20we%20go!;Building%20for%20the%20web;Python%2C%20Java%2C%20HTML;Always%20learning%20something%20new" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -18,10 +18,8 @@
 
 ## 👨‍💻 About Me
 
-
 - 🌱 Learning **Python, Java, and Machine Learning**
 - 🏎️ A **Formula 1** fan
-
 
 ---
 
@@ -30,21 +28,6 @@
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,java,html&theme=dark" alt="languages" />
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/reubendaniel30/TUGAS-KELOMPOK-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=reubendaniel30&repo=TUGAS-KELOMPOK-1&theme=tokyonight&hide_border=true" alt="TUGAS-KELOMPOK-1" />
-</a>
-<a href="https://github.com/reubendaniel30/ben-hello-world-java">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=reubendaniel30&repo=ben-hello-world-java&theme=tokyonight&hide_border=true" alt="ben-hello-world-java" />
-</a>
 
 </div>
 
