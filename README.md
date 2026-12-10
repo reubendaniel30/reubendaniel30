@@ -3,7 +3,6 @@
 </p>
 
 🎓 **Informatics Engineering** student at Universitas Pamulang, Indonesia
-☁️ Learning **Cloud & Generative AI on AWS** — AWS AI Academy 2026
 🤖 Exploring **Machine Learning** and **Data Science**
 💻 Love building things with **Python**
 🏎️ Formula 1 fan — lights out and away we go!
