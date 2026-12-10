@@ -21,7 +21,7 @@
 
 - 🌱 Learning **Python, Java, and Machine Learning**
 - 🏎️ A **Formula 1** fan
-- 💬 Ask me about **Python and Java**
+
 
 ---
 
